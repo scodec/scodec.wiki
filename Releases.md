@@ -45,3 +45,5 @@ For SBT users:
     resolvers += Resolver.sonatypeRepo("snapshots")
 
     libraryDependencies += "org.typelevel" %% "scodec-core" % "1.5.0-SNAPSHOT"
+
+ScalaDoc for the master branch is published [here](http://scodec.github.io/scodec/latest/api)
