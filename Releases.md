@@ -8,6 +8,7 @@ The following table lists all releases of scodec-core, along with compatible ver
 
 Version | Change Log | ScalaDoc | Scala | scodec-bits | scalaz | Shapeless 
 --------|------------|----------|-------|-----------|--------|-----------
+1.6.0   | [Change Log](https://github.com/scodec/scodec/blob/v1.6.0/CHANGELOG.md) | [ScalaDoc](http://docs.typelevel.org/api/scodec/core/stable/1.6.0) | 2.10, 2.11 | [1.0,2.0) | [7.1,7.2) | 2.0.0
 1.5.0   | [Change Log](https://github.com/scodec/scodec/blob/v1.5.0/CHANGELOG.md) | [ScalaDoc](http://docs.typelevel.org/api/scodec/core/stable/1.5.0) | 2.10, 2.11 | [1.0,2.0) | [7.1,7.2) | 2.0.0
 1.4.0   | [Change Log](https://github.com/scodec/scodec/blob/v1.4.0/CHANGELOG.md) | [ScalaDoc](http://docs.typelevel.org/api/scodec/core/stable/1.4.0) | 2.10, 2.11 | [1.0,2.0) | [7.1,7.2) | 2.0.0
 1.3.2   | [Change Log](https://github.com/scodec/scodec/blob/v1.3.2/CHANGELOG.md) | [ScalaDoc](http://docs.typelevel.org/api/scodec/core/stable/1.3.2) | 2.10, 2.11 | [1.0,2.0) | [7.1,7.2) | 2.0.0
